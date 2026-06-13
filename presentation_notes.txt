@@ -1,0 +1,12 @@
+Final IBM Data Science Capstone Presentation
+
+Project Topic:
+Predicting successful landing of SpaceX Falcon 9 first stage.
+
+Main Findings:
+- Launch site impacts landing success
+- Payload mass affects landing outcome
+- SVM model gave highest accuracy
+- Data visualization improved insights
+
+Best Model Accuracy: 88%
